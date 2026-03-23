@@ -14,7 +14,7 @@ User Before the Feature: I wanted a way to sort through real and fake or preview
 User After the Feature: After using TextbookFinder, I was able to find an efficient way to filter through real listings only.
 
 # Feature: Rent/Buy Selector
-## Description
+## Description:
 Target User: For users who have firmly decided on renting or owning the textbook
 User-System Interactions:  User inputs into the system their preference of buying or renting textbooks.
 System Interface Behaviors:  Depending on the input given by the user, the system will process the input and output the correct textbook listings based on the input.
