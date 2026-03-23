@@ -3,7 +3,8 @@
 Target User: Users who want to filter down listings based on particular interests.
 User-System Interactions: User selects whether they want to filter the listings by textbook condition, format, vendor, and price.  Filtering options are not mutually exclusive.
 System Interface Behaviors: When the user selects a filtering option, the system will output the listings depending on the filtering option chosen (ie. If the user selects “Price: Low to High”, the output will show the lowest price at the top).  Priority of the filtering options when multiple are selected will be decided upon later down the line.
-Value to Customer:  This feature provides users with a way to specifically filter down the textbook options based on what they are looking for in a textbook. If they are looking for the lowest-priced textbook, the system will give them the lowest-priced textbook at the top of the options.
+## Value to Customer:
+This feature provides users with a way to specifically filter down the textbook options based on what they are looking for in a textbook. If they are looking for the lowest-priced textbook, the system will give them the lowest-priced textbook at the top of the options.
 ## Reason for Inclusion:
 Let users filter options based on preference.
 ## Rationale:
