@@ -7,7 +7,7 @@ Our team proposed a Discord bot that takes a textbook title or ISBN and returns 
 # Existing Alternatives:
 	The main alternatives that exist in the market are manual comparison sites, such as BookScouter aggregators, and other retail comparison tools that are limited to a specific vendor. The shortcomings of these are that students are still forced to jump between multiple sites and tabs, and many tools don’t prioritize confirming the exact ISBN or edition. Most importantly, these applications require visiting external websites and are not as naturally integrated into the student workflow. TextbookFinder emphasizes verification of correct editions and ISBNs before ranking prices and produces a user-controlled output for the top X results through different filters. It also allows students to search results inside a platform that is already used, and is designed for fast and efficient decision-making above all.
 
-# Rationale
+# Rationale:
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-49f94460-7fff-fe83-13c0-b8c87a04e80e"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Rationale:</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
