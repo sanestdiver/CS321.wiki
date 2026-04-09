@@ -81,7 +81,7 @@ When inputting test cases to the MVP, this command is typed into the message bar
 Once you type in "/book" with a server that has this Book Price Bot, you can hit the tab button and then start typing in the book you want. By pressing Tab, it automatically adds the "query:" part of the command.
 
 ## Note
-- In the test cases, most of them only show up to four in the screenshot; however, there is a fifth option that is shown to the user, but it is under the fourth option
+- Most of the test cases only show a list of four options, but five options have in fact been output.
 
 ## Test Cases
 ### Test Case 1 - /book query: The Great Gatsby
