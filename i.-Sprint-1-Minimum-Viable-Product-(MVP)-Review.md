@@ -9,7 +9,7 @@
 - MVP reflects the use of Discord in the storyboard
 
 ### Differences
-- MVP displays the list of books differently
+- MVP displays each book listing by showing the rank it comes in when it comes to price, title, book cover, description, the actual price, and a link to the retailer.  Meanwhile, the storyboard only displays each book listing with the rank, title, and link to the retailer.
 - In the MVP, to search for a book, you need to type /book first. In the storyboard, it only shows the user typing the book's title.
 
 ***
@@ -39,7 +39,7 @@
 - By clicking on the link provided by the output list, it leads directly to the source of where to buy the book
 
 ### Differences
-- The way that the links are displayed is different.  In the storyboard, it shows how the link given to the user is the link, while the links provided by the output in the MVP are hyperlinks
+- The way that the links are displayed diverges between the MVP and the storyboard.  In the storyboard, it shows how the link given to the user is the full URL, while the links provided by the output in the MVP are hyperlinks instead
 
 ***
 
@@ -52,8 +52,8 @@
 - The processing of the book title/ISBN in the system
 
 ### Differences
-- The way the listings are displayed to the student is different
-- In the MVP, the correct book is confirmed through the system only, and does not ask the user if it is the correct book, like in the storyboard.
+- The way the listings are displayed to the student differs between the MVP and this storyboard.  In the storyboard, the book listings only include the ranking of the book based on the price, title, a short description, a link, and an image on the left side of the output. However, in the MVP, a larger description for the book is provided, hyperlinks are provided rather than URLs, and an image of the book cover is included on the right side of the listing rather than the left.
+- In the MVP, the correct book is confirmed through the system only for now, and it does not ask the user if it is the correct book, like in the storyboard.
 
 # Comparison with User Stories
 ## Feature: Textbook Search System
@@ -81,7 +81,7 @@ When inputting test cases to the MVP, this command is typed into the message bar
 Once you type in "/book" with a server that has this Book Price Bot, you can hit the tab button and then start typing in the book you want. By pressing Tab, it automatically adds the "query:" part of the command.
 
 ## Note
-- Most of the test cases only show a list of four options, but five options have in fact been output.
+- Most of the test cases only show a list of four options, but five options have in fact been output (Fifth option is lower down the screen).
 
 ## Test Cases
 ### Test Case 1 - /book query: The Great Gatsby
