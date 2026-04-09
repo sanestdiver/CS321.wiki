@@ -20,9 +20,9 @@
 </p>
 
 ### Similarities
-- The MVP's use of Discord
-- MVP processing input
-- MVP showing the top 5 cheapest book options
+- The MVP and storyboard's use of Discord
+- The way the MVP and storyboard process user input
+- The MVP and storyboard showing the top 5 cheapest book options
 
 ### Differences
 - The way the MVP displays the top 5 cheapest options is slightly different compared to the storyboard. The way that the MVP displays the books is that it shows the whole description of the book, while the storyboard only shows the rank, title, and the link
