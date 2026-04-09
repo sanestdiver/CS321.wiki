@@ -75,4 +75,26 @@
 - The MVP provides the user with the correct book that they are looking for and not a random listing.
 
 # Testing
-body
+## Test Case Format
+When inputting test cases to the MVP, this command is typed into the message bar on Discord
+- /book query:<Book Title>
+Once you type in "/book" with a server that has this Book Price Bot, you can hit the tab button and then start typing in the book you want. By pressing Tab, it automatically adds the "query:" part of the command.
+
+## Note
+- In the test cases, most of them only show up to four in the screenshot; however, there is a fifth option that is shown to the user, but it is under the fourth option
+
+## Test Cases
+### Test Case 1 - /book query: The Great Gatsby
+<img width="540" height="960" alt="image" src="https://github.com/user-attachments/assets/1b9d612d-d558-40e1-8d05-5f3a25b57841" />
+
+### Test Case 2 - /book query: Chainsaw Man, Vol. 1
+<img width="540" height="960" alt="image" src="https://github.com/user-attachments/assets/58d296ee-cf45-493d-a5ba-50e5670551ce" />
+
+### Test Case 3 - /book query: Tim Roughgarden, Algorithms Illuminated, Omnibus Edition
+<img width="540" height="960" alt="image" src="https://github.com/user-attachments/assets/69a513d1-05b2-4592-bba2-d48405e57da4" />
+
+
+### Test Case 4 - /book query: Fundamentals of Database System (7th Edition) by Ramez Elmasri and Shamkant B. Navathe
+<img width="540" height="960" alt="image" src="https://github.com/user-attachments/assets/8654145e-0208-4570-8f8b-eef4fa4f84bf" />
+
+
