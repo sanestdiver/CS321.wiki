@@ -53,26 +53,26 @@
 
 ### Differences
 - The way the listings are displayed to the student is different
-- In the MVP, the correct book is confirmed through the system only and does not ask the user if it is the correct book, like in the storyboard.
+- In the MVP, the correct book is confirmed through the system only, and does not ask the user if it is the correct book, like in the storyboard.
 
 # Comparison with User Stories
 ## Feature: Textbook Search System
-
 ### User Story 1: As a student, I want to search by title or ISBN so I can find the right textbook for my class.
+- In the MVP, the user is able to search for their textbook via title and ISBN.
 
 ## Feature: View Ranked Results
-
 ### User Story 1: As a student, I want to search my textbook to get a list of the most cheapest valid options, and change the number of top X finds.
-
+- In the MVP, the user is currently limited to seeing only the list of the top 5 cheapest options for the book they input.
 ### User Story 2: As a student, I want results sorted by price so I can quickly find the cheapest option.
+- The MVP automatically sorts the listings by price (low to high)
 
 ## Feature: Direct Links to Listings
-
 ### User Story 1: As a student, I want direct links so I don’t have to search for the listing again.
+- In the list of books given to the user, it gives hyperlinks that go directly to the source where they can buy the book.
 
 ## Feature: Resolve/Confirm ISBN and Edition
-
 ### User Story 1: When I try looking for a cheaper version of a textbook, I get excited when I see a cheap price, but then realize it’s for a completely different edition.
+- The MVP provides the user with the correct book that they are looking for and not a random listing.
 
 # Testing
 body
