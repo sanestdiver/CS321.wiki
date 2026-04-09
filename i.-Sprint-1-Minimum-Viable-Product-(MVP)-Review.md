@@ -76,8 +76,9 @@
 
 # Testing
 ## Test Case Format
-When inputting test cases to the MVP, this command is typed into the message bar on Discord
-- /book query:<Book Title>
+When inputting test cases to the MVP, this command is typed into the message bar on Discord: 
+- /book query:\<Book Title\>
+
 Once you type in "/book" with a server that has this Book Price Bot, you can hit the tab button and then start typing in the book you want. By pressing Tab, it automatically adds the "query:" part of the command.
 
 ## Note
