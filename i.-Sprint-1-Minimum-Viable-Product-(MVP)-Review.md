@@ -68,7 +68,7 @@
 
 ## Feature: Direct Links to Listings
 ### User Story 1: As a student, I want direct links so I don’t have to search for the listing again.
-- In the list of books given to the user, it gives hyperlinks that go directly to the source where they can buy the book.
+- In the list of books given to the user, hyperlinks are provided to the user, which go directly to the source where they can buy the book.
 
 ## Feature: Resolve/Confirm ISBN and Edition
 ### User Story 1: When I try looking for a cheaper version of a textbook, I get excited when I see a cheap price, but then realize it’s for a completely different edition.
