@@ -56,7 +56,23 @@
 - In the MVP, the correct book is confirmed through the system only and does not ask the user if it is the correct book, like in the storyboard.
 
 # Comparison with User Stories
-body
+## Feature: Textbook Search System
+
+### User Story 1: As a student, I want to search by title or ISBN so I can find the right textbook for my class.
+
+## Feature: View Ranked Results
+
+### User Story 1: As a student, I want to search my textbook to get a list of the most cheapest valid options, and change the number of top X finds.
+
+### User Story 2: As a student, I want results sorted by price so I can quickly find the cheapest option.
+
+## Feature: Direct Links to Listings
+
+### User Story 1: As a student, I want direct links so I don’t have to search for the listing again.
+
+## Feature: Resolve/Confirm ISBN and Edition
+
+### User Story 1: When I try looking for a cheaper version of a textbook, I get excited when I see a cheap price, but then realize it’s for a completely different edition.
 
 # Testing
 body
