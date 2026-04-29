@@ -1,1 +1,0 @@
-Briefly discuss all the tools, platform, design patterns (at least 5) used when implementing your solution
