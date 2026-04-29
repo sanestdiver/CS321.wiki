@@ -1,5 +1,3 @@
-Briefly discuss all the tools, platform, design patterns (at least 5) used when implementing your solution
-
 Tech Stack for BookBot:
 - Python: main programming language for all files
 - Discord.py: UI interaction layer (what users see)
