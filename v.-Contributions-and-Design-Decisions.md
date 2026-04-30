@@ -8,7 +8,7 @@
 
 ### Brendan
 * Implemented the Google Books API handling and configuration setup.
-* Implemented communication with APIs and fallbacks for failed communication.\
+* Implemented communication with APIs and fallbacks for failed communication.
 
 ### Minh
 * Implemented the Discord command structure and embed message formatting.
