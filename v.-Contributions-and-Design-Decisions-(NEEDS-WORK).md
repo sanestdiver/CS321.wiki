@@ -1,7 +1,6 @@
 # Contributions
 * Describe how the work was distributed for development purposes and mention who implemented each piece. Include % contributions if multiple people have worked on any component.
 # Design Decisions
-* Each team member provides at least 4 design diagrams and implements them. Another team member must verify and approve them once in the repo. The points are awarded only if the code runs, and it is consistent with its design. Not adhering to software quality principles will cause deductions.
 ## UI Layer
 
 ## Application Layer
@@ -18,22 +17,101 @@ Instead of a traditional database approach, we are using the Google Books API as
 <div align="center">
   <img width="350" height="534" alt="image" src="https://github.com/user-attachments/assets/69c9247e-fdb9-400d-8fe2-27306f7f9b9d" />
 </div>
-
+<br>
+<br>
 <p align="center">Detailed Class Diagram</p>
 <div align="center">
   <img width="561" height="292" alt="image" src="https://github.com/user-attachments/assets/ee95c9ff-8217-4fa4-9d67-eddce63f9065" />
 </div>
-
+<br>
+<br>
 <p align="center">Sequence Diagram</p>
 <div align="center">
   <img width="560" height="407" alt="image" src="https://github.com/user-attachments/assets/c7a20898-4d9b-4828-bef9-59d665a7900c" />
 </div>
-
+<br>
+<br>
 <p align="center">Layered Architecture Diagram</p>
 <div align="center">
   <img width="388" height="450" alt="image" src="https://github.com/user-attachments/assets/7f680121-999c-4fad-9d8c-23fb2c49d306" />
 </div>
+<br>
+<br>
 
 ### Application Layer
+<p align="center">Conceptual Class Diagram</p>
+<div align="center">
+  <img width="488" height="300" alt="image" src="https://github.com/user-attachments/assets/5ee780c0-40c9-4977-8fc0-a99803226fad" />
+</div>
+<br>
+<br>
+<p align="center">Detailed Class Diagram</p>
+<div align="center">
+  <img width="343" height="361" alt="image" src="https://github.com/user-attachments/assets/9130fa4f-e8f0-40cc-ad31-220c062c3e32" />
+</div>
+<br>
+<br>
+<p align="center">Sequence Diagram</p>
+<div align="center">
+  <img width="566" height="372" alt="image" src="https://github.com/user-attachments/assets/644e809c-61e9-42c4-8696-d646155be361" />
+</div>
+<br>
+<br>
+<p align="center">Responsibility Diagram</p>
+<div align="center">
+  <img width="452" height="232" alt="image" src="https://github.com/user-attachments/assets/5f3424bb-b414-4793-8cab-0b630befdf24" />
+</div>
+<br>
+<br>
+
 ### Persistence Layer
+<p align="center">Persistence Class Diagram</p>
+<div align="center">
+  <img width="311" height="330" alt="image" src="https://github.com/user-attachments/assets/3dfdbb23-3c1b-4cbd-873c-030e7e5f0ec8" />
+</div>
+<br>
+<br>
+<p align="center">Database/Schema Diagram</p>
+<div align="center">
+  <img width="145" height="273" alt="image" src="https://github.com/user-attachments/assets/4be1e831-4cfc-418b-b1c2-316890ca2ef5" />
+</div>
+<br>
+<br>
+<p align="center">Sequence Diagram for Saving/Retrieving Data</p>
+<div align="center">
+  <img width="370" height="211" alt="image" src="https://github.com/user-attachments/assets/a4b232cc-5b2f-4447-9833-df6ae4a46bcf" />>
+</div>
+<br>
+<br>
+<p align="center">Layered Dependency Diagram</p>
+<div align="center">
+  <img width="329" height="379" alt="image" src="https://github.com/user-attachments/assets/450526a4-fb7e-4fab-aa57-618b37fbd6c8" />
+</div>
+<br>
+<br>
+
 ### Full System
+<p align="center">Overall Layered Architecture Diagramm</p>
+<div align="center">
+  <img width="491" height="379" alt="image" src="https://github.com/user-attachments/assets/1d1b8fbd-566b-483f-9f0c-96fb9f5eed07" />
+</div>
+<br>
+<br>
+<p align="center">Full-System Sequence Diagram</p>
+<div align="center">
+  <img width="533" height="418" alt="image" src="https://github.com/user-attachments/assets/9f2ba24a-f3e4-4650-90e4-2020e28c2d44" />
+</div>
+<br>
+<br>
+<p align="center">Deployment or Technology Stack Diagram</p>
+<div align="center">
+  <img width="504" height="318" alt="image" src="https://github.com/user-attachments/assets/fae7caa6-2e65-4e54-85b8-f2b6a4ac78cd" />
+</div>
+<br>
+<br>
+<p align="center">Final Integrated Class/Package Diagram</p>
+<div align="center">
+  <img width="439" height="592" alt="image" src="https://github.com/user-attachments/assets/56274a0b-0555-4b89-add4-22163492404f" />
+</div>
+<br>
+<br>
