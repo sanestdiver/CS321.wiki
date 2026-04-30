@@ -1,6 +1,7 @@
 # Contributions
 ### Ashley
-* Implemented the main bot startup logic, the Discord view components, and connection fallbacks.
+* Implemented the main bot startup logic and the Discord view components.
+* Implemented connection fallbacks.
 
 ### Matthew
 * Implemented the helper utility functions used for ISBN cleaning and ISBN format checking.
