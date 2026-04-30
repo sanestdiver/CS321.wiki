@@ -14,9 +14,24 @@ Instead of a traditional database approach, we are using the Google Books API as
 
 ## Diagrams
 ### UI Layer
+<p align="center">Conceptual Class Diagram</p>
 <div align="center">
-  Conceptual Class Diagram
-  <img src="https://example.com/image.jpg" alt="Description">
+  <img width="350" height="534" alt="image" src="https://github.com/user-attachments/assets/69c9247e-fdb9-400d-8fe2-27306f7f9b9d" />
+</div>
+
+<p align="center">Detailed Class Diagram</p>
+<div align="center">
+  <img width="561" height="292" alt="image" src="https://github.com/user-attachments/assets/ee95c9ff-8217-4fa4-9d67-eddce63f9065" />
+</div>
+
+<p align="center">Sequence Diagram</p>
+<div align="center">
+  <img width="560" height="407" alt="image" src="https://github.com/user-attachments/assets/c7a20898-4d9b-4828-bef9-59d665a7900c" />
+</div>
+
+<p align="center">Layered Architecture Diagram</p>
+<div align="center">
+  <img width="388" height="450" alt="image" src="https://github.com/user-attachments/assets/7f680121-999c-4fad-9d8c-23fb2c49d306" />
 </div>
 
 ### Application Layer
