@@ -1,5 +1,20 @@
 # Contributions
-* Describe how the work was distributed for development purposes and mention who implemented each piece. Include % contributions if multiple people have worked on any component.
+### Ashley
+* Implemented the main bot startup logic, the Discord view components, and connection fallbacks.
+
+### Matthew
+* Implemented the helper utility functions used for ISBN cleaning and ISBN format checking.
+* Managed user inputs for invalid/ISBN checking such as 10 or 13 format ISBNs.
+
+### Brendan
+* Implemented the Google Books API handling and configuration setup.
+* Implemented communication with APIs and fallbacks for failed communication.\
+
+### Minh
+* Implemented the Discord command structure and embed message formatting.
+* Helped connect the modularized files together since the earlier versions of the bot were originally written in a single-file structure.
+* Wrote most of the first iteration of the bot.
+
 # Design Decisions
 ## UI Layer
 The UI layer was built upon Discord slash commands, embed, and interactive modules. The main file responsible for the UI layer is the commands file which directly defines the commands used by the user such as /help, /buy, /rent, and /all. These commands are how the user interacts with Discord. When a user enters a command, the UI Layer receives the input and sends it to the Application Layer for processing.
