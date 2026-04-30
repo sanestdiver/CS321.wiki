@@ -2,6 +2,15 @@
 * Describe how the work was distributed for development purposes and mention who implemented each piece. Include % contributions if multiple people have worked on any component.
 # Design Decisions
 ## UI Layer
+The UI layer was built upon Discord slash commands, embed, and interactive modules. The main file responsible for the UI layer is the commands file which directly defines the commands used by the user such as /help, /buy, /rent, and /all. These commands are how the user interacts with Discord. When a user enters a command, the UI Layer receives the input and sends it to the Application Layer for processing.
+
+For the /buy command, the user enters a book title or ISBN. The UI layer then checks the user's query and calls the correct book search logic, and displays the results back to the user via embeds. The results are shown through embedded messages instead of plain text as it better organizes the information and makes it more visually appealing. The embeds display important details such as the title, author, price, ISBN, and possible purchase links.
+
+The UI layer utilizes helper functions such as create_result_embed(), create_placeholder_embed(), and create_help_embed() to keep the Discord messages consistent. The help embed is a manual for the user on how to use the bot, while placeholder embeds are used for features such as renting and combined listings that are not fully implemented. This keeps the user experience polished as users still receive a proper response instead of an error or an unfinished message.
+
+Another important component of the UI layer is the BookSelectView, which allows users to interact with search results through Discord components such as dropdown menus or buttons. This makes the bot more robust and easier to use, as users do not have to scroll through an excessive amount of text; instead, they can select the correct book result they want and view further details.
+
+Overall, the UI layer is responsible for user interaction, input management and result display. It does not directly handle the main book-searching logic or raw API processing. Keeping the UI separate from the Application and Persistence Layers makes the bot easier to maintain because visual changes can be made without changing the core book search logic. This modular approach allows for further changes to be made on UI without having to change the other layers.
 
 ## Application Layer
 The classes created in order to build the Application layer were book_util and book_api (to an extent).
