@@ -26,7 +26,7 @@
 
 ### Differences
 - The way the MVP displays the top 5 cheapest options is slightly different compared to the storyboard. The way that the MVP displays the books is that it shows the whole description of the book, while the storyboard only shows the rank, title, and the link
-- The MVP does not show the "Showing Top 5 Cheapest Options" text; rather, it highlights the cheapest option with the tag "🏷️ Cheapest Option" and shows that it is rank 1
+- The MVP does not show the "Showing Top 5 Cheapest Options" text; rather, it highlights the cheapest option with the tag "Cheapest Option" and shows that it is rank 1
 
 ***
 
