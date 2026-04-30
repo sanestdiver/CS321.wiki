@@ -73,7 +73,7 @@ Instead of a traditional database approach, we are using the Google Books API as
 <br>
 <p align="center">Database/Schema Diagram</p>
 <div align="center">
-  <img width="145" height="273" alt="image" src="https://github.com/user-attachments/assets/4be1e831-4cfc-418b-b1c2-316890ca2ef5" />
+  <img width="185" height="356" alt="image" src="https://github.com/user-attachments/assets/f0a30704-bf16-4971-8ee6-0d53ba9d43a1" />
 </div>
 <br>
 <br>
